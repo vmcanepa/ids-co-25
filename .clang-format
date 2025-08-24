@@ -1,4 +1,4 @@
-BaseOnStyle: LLVM
+BasedOnStyle: LLVM
 UseTab: Never
 IndentWidth: 4
 TabWidth: 4
